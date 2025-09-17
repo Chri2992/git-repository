@@ -1,0 +1,18 @@
+#!/bin/bash
+
+# Cool Bash script: Shows system info and opens GitHub in your browser
+
+echo "Welcome to your cool system info script!"
+echo "----------------------------------------"
+echo "Hostname: $(hostname)"
+echo "Uptime: $(uptime -p)"
+echo "Logged in users:"
+who
+echo "Memory usage:"
+free -h
+echo "Disk usage:"
+df -h | grep '^/'
+
+echo ""
+echo "Opening GitHub in your default browser..."
+"$BROWSER" https://github.com
